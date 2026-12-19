@@ -1,0 +1,16 @@
+# Tajni podaci (lozinke, API ključevi)
+.env
+.env.*
+!.env.example
+
+# Sistemski fajlovi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+
+# Zavisnosti i build
+node_modules/
+dist/

@@ -1,0 +1,15 @@
+## Cijene
+- Cijena zavisi od usluge.
+- Okvirne cijene:
+  - Šišanje: 10–25 KM
+  - Pranje kose: 10 KM
+  - Feniranje: 20 KM
+  - Pranje + feniranje: 25 KM
+  - Šišanje + pranje + feniranje: 40 KM
+  - Farbanje cijele kose: 75 KM
+  - Pramenovi: 120 KM
+  - Balayage: 150 KM
+  - Keratinski tretman: 150 KM
+  - Lokne: 30 KM
+  - Preliv: 30 KM
+  - Maska za kosu: 10 KM
