@@ -109,6 +109,14 @@ meniPozadina.addEventListener('click', zatvoriMeni);
 // Klik na stavku menija zatvara meni (glatki skrol radi CSS)
 meni.querySelectorAll('a').forEach((a) => a.addEventListener('click', zatvoriMeni));
 
+// "Početna" (u meniju i logo) glatko skrola skroz na vrh
+document.querySelectorAll('a[href="#pocetna"]').forEach((a) => {
+  a.addEventListener('click', (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: manjeAnimacija ? 'auto' : 'smooth' });
+  });
+});
+
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') zatvoriMeni();
 });
